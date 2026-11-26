@@ -1,66 +1,84 @@
-Architecture Decision Record (ADR) System
+# Architecture Decision Record (ADR) System
 
-About the Project
+A console-based Java application for creating, managing, and tracking Architecture Decision Records (ADRs) using MongoDB.
 
-The Architecture Decision Record (ADR) System is a console-based Java application used to document and manage architectural decisions in software projects. It stores decision details such as context, decision, status, and consequences using MongoDB.
+## About the Project
 
-Technologies Used
+The Architecture Decision Record (ADR) System helps software teams document important architectural decisions. It stores information such as the decision title, context, decision details, status, and consequences in a MongoDB database.
 
-Java (JDK 11 or above)
+The application provides a command-line interface to manage architectural records.
 
-MongoDB
+## Technologies Used
 
-MongoDB Java Driver
+- **Programming Language:** Java (JDK 11 or above)
+- **Database:** MongoDB
+- **Database Connectivity:** MongoDB Java Driver
+- **Interface:** Command-Line Interface (CLI)
 
-Command Line Interface (CLI)
+## Features
 
-Features
+- Create new architecture decision records
+- View individual decision records
+- Update existing records
+- Delete records
+- List all decision records
+- Search records by title or keyword
 
-Create, view, update, and delete ADRs
+## Project Structure
 
-List all ADRs
+```text
+ADRSystem/
+└── src/
+    ├── Adr.java
+    ├── AdrRepository.java
+    ├── AdrService.java
+    ├── Cli.java
+    └── Main.java
+```
 
-Search ADRs by title
+## Prerequisites
 
-Project Structure
-Adr.java
-AdrRepository.java
-AdrService.java
-Cli.java
-Main.java
+Before running the application, make sure you have:
 
-How to Run
+- Java JDK 11 or above
+- MongoDB installed and running
+- MongoDB Java Driver configured in the project
 
-Install and start MongoDB.
+## How to Run
 
-Open the project in a Java IDE.
+1. Install and start MongoDB.
+2. Open the project in a Java IDE or configure it using the command line.
+3. Add the MongoDB Java Driver to the project.
+4. Run `Main.java`.
+5. Use the command-line interface to manage ADR records.
 
-Add MongoDB driver JAR files.
+## Available Commands
 
-Run Main.java.
+| Command | Description |
+|---|---|
+| `create` | Create a new ADR |
+| `list` | Display all ADRs |
+| `view <id>` | View an ADR |
+| `update <id>` | Update an ADR |
+| `delete <id>` | Delete an ADR |
+| `search <keyword>` | Search ADRs |
+| `exit` | Exit the application |
 
-Use CLI commands to manage ADRs.
+## Screenshots
 
-Commands
+### Application Interface
 
-create – Create a new ADR
+![ADR System Screenshot 1](https://github.com/user-attachments/assets/ed5eaa70-c6d8-4924-8439-9a73ed9e7b1e)
 
-list – List all ADRs
+![ADR System Screenshot 2](https://github.com/user-attachments/assets/7e9f78fe-2da7-4c64-ba7d-70a635ecb884)
 
-view <id> – View ADR details
+## Learning Outcomes
 
-update <id> – Update an ADR
+- Practiced Java programming and object-oriented concepts.
+- Worked with MongoDB for storing and managing records.
+- Gained experience with CRUD operations.
+- Organized application functionality across multiple Java classes.
 
-delete <id> – Delete an ADR
+---
 
-search <keyword> – Search ADRs
-
-exit – Exit the application
-
-Conclusion
-
-This project provides a simple and effective way to record and manage architectural decisions, improving decision traceability and maintainability in software development.
-
-<img width="1920" height="1080" alt="Screenshot (10)" src="https://github.com/user-attachments/assets/ed5eaa70-c6d8-4924-8439-9a73ed9e7b1e" />
-<img width="1920" height="1080" alt="Screenshot (7)" src="https://github.com/user-attachments/assets/7e9f78fe-2da7-4c64-ba7d-70a635ecb884" />
-
+**Note:** This is a college project developed to practice Java application development and database integration.
